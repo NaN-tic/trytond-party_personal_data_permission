@@ -223,3 +223,115 @@ msgstr "No s’ha configurat l’URL de connexió de VidSigner. Establiu l’opc
 msgctxt "model:ir.message,text:missing_vidsigner_document"
 msgid "There is no VidSigner document identifier. Send the document for signature before checking or retrieving it."
 msgstr "No hi ha cap identificador de document de VidSigner. Envieu el document a signar abans de consultar-lo o recuperar-lo."
+
+msgctxt "field:ir.attachment,file_path:"
+msgid "File path"
+msgstr "Camí del fitxer"
+
+msgctxt "field:party.permission.device.configuration,IP:"
+msgid "IP"
+msgstr "IP"
+
+msgctxt "field:party.permission.device.configuration,device_name:"
+msgid "Device name"
+msgstr "Nom del dispositiu"
+
+msgctxt "field:party.permission.device.configuration,user:"
+msgid "User"
+msgstr "Usuari"
+
+msgctxt "field:party.personal_data.permission,accept_sms:"
+msgid "Accept SMS"
+msgstr "Accepta SMS"
+
+msgctxt "field:party.personal_data.permission,company:"
+msgid "Company"
+msgstr "Empresa"
+
+msgctxt "field:party.personal_data.permission,doc_gui:"
+msgid "Document ID"
+msgstr "Identificador del document"
+
+msgctxt "field:party.personal_data.permission,document:"
+msgid "Document"
+msgstr "Document"
+
+msgctxt "field:party.personal_data.permission,document_image:"
+msgid "Document Image"
+msgstr "Imatge del document"
+
+msgctxt "field:party.personal_data.permission,document_image_attach:"
+msgid "Document Image"
+msgstr "Imatge del document"
+
+msgctxt "field:party.personal_data.permission,file_name:"
+msgid "File name"
+msgstr "Nom de fitxer"
+
+msgctxt "field:party.personal_data.permission,guardian:"
+msgid "Guardian"
+msgstr "Tutor legal"
+
+msgctxt "field:party.personal_data.permission,issue_date:"
+msgid "Issue Date"
+msgstr "Data d'emissió"
+
+msgctxt "field:party.personal_data.permission,revocation_date:"
+msgid "Revocation Date"
+msgstr "Data de revocació"
+
+msgctxt "field:party.personal_data.permission,state:"
+msgid "State"
+msgstr "Estat"
+
+msgctxt "model:ir.rule.group,name:rule_group_personal_data_permission"
+msgid "User in company"
+msgstr "Usuari de l'empresa"
+
+msgctxt "model:party.permission.device.configuration,string:"
+msgid "Party Permission Device Configuration"
+msgstr "Configuració del dispositiu de permisos de tercers"
+
+msgctxt "model:party.personal_data.permission,string:"
+msgid "Party Personal Data Permission"
+msgstr "Permís de dades personals del tercer"
+
+msgctxt "selection:party.personal_data.permission,state:"
+msgid "Draft"
+msgstr "Esborrany"
+
+msgctxt "selection:party.personal_data.permission,state:"
+msgid "Rejected"
+msgstr "Rebutjat"
+
+msgctxt "selection:party.personal_data.permission,state:"
+msgid "Revoked"
+msgstr "Revocat"
+
+msgctxt "selection:party.personal_data.permission,state:"
+msgid "Signed"
+msgstr "Signat"
+
+msgctxt "selection:party.personal_data.permission,state:"
+msgid "Waiting"
+msgstr "En espera"
+
+msgctxt "view:party.personal_data.permission:"
+msgid "Are you sure you want to revoke this Personal Data Permission?  "
+msgstr "Segur que voleu revocar aquest permís de dades personals?  "
+
+msgctxt "view:party.personal_data.permission:"
+msgid "Collect"
+msgstr "Recull"
+
+msgctxt "view:party.personal_data.permission:"
+msgid "Revoke"
+msgstr "Revoca"
+
+msgctxt "view:party.personal_data.permission:"
+msgid "Send"
+msgstr "Envia"
+
+msgctxt "view:party.personal_data.permission:"
+msgid "Sign"
+msgstr "Signa"
